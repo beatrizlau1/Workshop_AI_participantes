@@ -1,0 +1,8 @@
+.Renviron
+.Rhistory
+.Rproj.user/
+.Rproj.user
+.RData
+.httr-oauth
+.DS_Store
+.quarto
