@@ -114,3 +114,16 @@ get_dataset_stats_tool = ellmer::tool(
   arguments = list()
 )
 
+
+
+
+# MCP ####
+
+library(mcptools)
+ferramentas = mcptools::mcp_tools(config = "<onde-está-o-ficheiro-config.json>")
+
+for(ferramenta in ferramentas){
+  chat$register_tool(ferramenta)
+}
+
+chat$chat("Que horas são?")
