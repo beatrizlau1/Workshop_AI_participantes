@@ -256,10 +256,12 @@ filtrar_dados <- function(df, condicoes, ligacao = "E") {
 
 filtro_final = function(dataset, condicoes, ligacao = "E"){
   # 1. Queremos que o dataset seja apenas um nome para depois o código ir buscá-lo às variáveis ambiente
+  # DICA: usa a função get()
   
   # 2. Queremos correr o nosso filtro e obter a base de dados final
   
   # 3. Queremos atualizar os dados para estes novos que acabámos de filtrar
+  # DICA: Usa dados(df_filtrado)
   
   # 4. Queremos devolver ao LLM uma pequena mensagem a dizer que o filtro foi aplicado (por exemplo, quantas linhas ficaram)
 }
