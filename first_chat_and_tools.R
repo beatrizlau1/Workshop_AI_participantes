@@ -6,6 +6,15 @@ library(ellmer)
 
 # Primeiro Chat ####
 
+#link do Google Ai Studio: https://aistudio.google.com
+
+# Modelos disponíveis:
+# gemini-2.5-flash
+# gemini-3.5-flash
+# gemini-3.5-flash-lite
+# gemini-3.6-flash
+# gemini-3.1-flash-lite
+# gemini-3.8-flash
 
 
 chat = chat_google_gemini(
@@ -88,7 +97,7 @@ get_stats <- function(x) {
 }
 
 
-get_dataset_stats <- function(dataset, coluna = NULL) {
+get_dataset_stats <- function(dataset_name, coluna = NULL) {
   
   df <- get(dataset, envir = .GlobalEnv) # com este código vamos buscar o dataset que deve estar guardado nas nossas variáveis ambiente
   
@@ -108,10 +117,13 @@ get_dataset_stats <- function(dataset, coluna = NULL) {
 # Registar tools ####
 
 get_dataset_stats_tool = ellmer::tool(
-  fun= ,
+  fun= get_dataset_stats,
   name = "",
   description = "",
-  arguments = list()
+  arguments = list(
+    dataset_name = ,
+    coluna = 
+  )
 )
 
 
