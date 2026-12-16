@@ -6,7 +6,7 @@ library(ellmer)
 
 # Primeiro Chat ####
 
-#link do Google Ai Studio: https://aistudio.google.com
+#link do Google Ai Studio: https://aistudio.google.com/api-keys
 
 # Modelos disponíveis:
 # gemini-2.5-flash
