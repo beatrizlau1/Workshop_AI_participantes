@@ -209,11 +209,13 @@ filtrar_dados <- function(df, condicoes, ligacao = "E") {
   
   # Começa por criar um vetor com as linhas que queremos manter: colocamos todas as linhas a TRUE ( se ligação for E) ou a FALSE ( se ligação for OU)
   
-  #Escreve aqui a condição
+  if (ligacao == "OU") {
+    manter <- rep(FALSE, nrow(df))
+  } else {
+    manter <- rep(TRUE, nrow(df))
+  }
   
-  # ...
   
-  #DICA: usa if ... else, rep()
   
 
   
@@ -226,16 +228,16 @@ filtrar_dados <- function(df, condicoes, ligacao = "E") {
       condicoes$valor[i] # Vai buscar o valor que o LLm definiu com base na nossa pergunta
     )
     
-    #Escreve aqui a condição
-    
-    # ...
-    
-    # Dica: usa if...else, | ou & 
+    if (ligacao == "OU") {
+      manter <- manter | cond # AQUI se for FALSE e TRUE, mantem-se
+    } else {
+      manter <- manter & cond # AQUI a condição e base de dados tem que ser TRUE
+    }
    
   }
   
-  # coloca a FALSE qualquer valor nulo (NA)
-  # retorna apenas as linhas que queremos manter
+  manter[is.na(manter)] <- FALSE # coloca a FALSE qualquer valor nulo (NA)
+  return(df[manter, ]) # retorna apenas as linhas que queremos manter
 
 }
 
