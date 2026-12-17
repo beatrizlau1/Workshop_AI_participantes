@@ -92,7 +92,7 @@ get_dataset_stats <- function(dataset, coluna = NULL) {
   
   res = if (!is.null(coluna)) {
     
-    return(get_stats(df[[coluna]])) 
+    get_stats(df[[coluna]])
     # se o argumento 'coluna' não é nula, então apenas queremos analisar a coluna daquele dataset especifico: o mesmo que escrever dataset$coluna
   }
   else {
