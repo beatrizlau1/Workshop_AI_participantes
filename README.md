@@ -10,3 +10,7 @@ FICHEIROS:
 
 - first_app_and_tools.pdf: Documento com o passo a passo para a segunda parte do workshop;
 - Exercicio_shiny.pdf: Documento com o conjunto de exercícios que serão realizados ao longo do workshop. 
+
+
+# Slides da apresentação
+https://beatrizlau1.github.io/Workshop_AI_participantes/apresentacao_workshop.html 
