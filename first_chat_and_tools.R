@@ -132,7 +132,7 @@ get_dataset_stats_tool = ellmer::tool(
 # MCP ####
 
 library(mcptools)
-ferramentas = mcptools::mcp_tools(config = "<onde-está-o-ficheiro-config.json>")
+ferramentas = mcptools::mcp_tools(config = here::here("config.json"))
 
 for(ferramenta in ferramentas){
   chat$register_tool(ferramenta)
