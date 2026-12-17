@@ -114,7 +114,7 @@ get_dataset_stats <- function(dataset_name, coluna = NULL) {
 }
 
 
-# Registar tools ####
+# Criar tools ####
 
 get_dataset_stats_tool = ellmer::tool(
   fun= get_dataset_stats,
@@ -126,6 +126,10 @@ get_dataset_stats_tool = ellmer::tool(
   )
 )
 
+
+# Registar tool no chat
+
+chat$register_tool(get_dataset_stats_tool)
 
 
 
